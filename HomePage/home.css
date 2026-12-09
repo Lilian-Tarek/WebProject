@@ -1,0 +1,196 @@
+
+/* ================= GENERAL STYLES ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+
+.hero-section {
+    width: 100%;
+    min-height: 640px;
+
+    /* Hero Background Image */
+    background-image:
+        linear-gradient(
+            rgba(0, 35, 45, 0.35),
+            rgba(0, 0, 0, 0.30)
+        ),
+        url("../Images/hero-beach.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: flex-start;
+
+    position: relative;
+}
+
+
+
+.hero-content {
+    padding: 120px 40px 60px;
+    color: white;
+    width: 100%;
+}
+
+
+
+.location-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 13px;
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 4px;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 25px;
+}
+
+.location-icon {
+    font-size: 17px;
+}
+
+
+
+.hero-subtitle {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+
+    margin-bottom: 20px;
+}
+
+
+
+.hero-title {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 66px);
+    font-weight: normal;
+    line-height: 1.15;
+
+    max-width: 850px;
+    margin-bottom: 28px;
+}
+
+
+/* ================= DESCRIPTION ================= */
+
+.hero-description {
+    font-size: 17px;
+    line-height: 1.8;
+
+    max-width: 650px;
+    margin-bottom: 28px;
+}
+
+
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    background-color: #fffdf2;
+    color: #155c5b;
+
+    text-decoration: none;
+
+    padding: 15px 24px;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+    background-color: #155c5b;
+    color: white;
+}
+
+.arrow-icon {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+.explore-btn:hover .arrow-icon {
+    transform: translateX(5px);
+}
+
+
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: 600px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 100px 25px 50px;
+    }
+
+    .hero-title {
+        font-size: 44px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .hero-section {
+        min-height: 580px;
+    }
+
+    .hero-content {
+        padding: 90px 20px 40px;
+    }
+
+    .location-badge {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+    }
+
+    .hero-title {
+        font-size: 37px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .explore-btn {
+        padding: 13px 18px;
+    }
+
+}
