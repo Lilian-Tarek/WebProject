@@ -1,0 +1,228 @@
+/* Start Section */
+.start-section {
+    background-color: #fffdf3;
+}
+
+.start {
+    max-width: 1266px;
+    padding-top: 88px !important;
+    padding-bottom: 87px !important;
+}
+
+/* Start Image */
+.start-img img {
+    width: 100%;
+    max-width: 632px;
+    height: 510px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Start Content */
+.start-content {
+    padding-left: 15px;
+}
+
+/* Small Title */
+.start-content p:first-child {
+    color: #287f7c;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Main Heading */
+.start-content h1 {
+    color: #123638;
+    font-family: Georgia, serif;
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+
+/* Description */
+.start-content p:not(:first-child) {
+    color: #65777a;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Button */
+.start-content .btn-success {
+    background-color: #006b68;
+    border-color: #006b68;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 7px;
+    font-size: 15px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.start-content .btn-success:hover {
+    background-color: #005653;
+    border-color: #005653;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+
+    .start-content {
+        padding-left: 15px;
+    }
+
+    .start-img img {
+        height: 420px;
+    }
+
+    .start-content h1 {
+        font-size: 45px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .start {
+        padding-top: 40px !important;
+        padding-bottom: 50px !important;
+    }
+
+    .start-img img {
+        height: 350px;
+    }
+
+    .start-content {
+        padding-left: 12px;
+    }
+
+    .start-content h1 {
+        font-size: 40px;
+    }
+
+}
+
+/* About Section */
+.about {
+    background-color: #fbf4e9;
+}
+
+/* About Content */
+.about-content {
+    max-width: 850px;
+}
+
+.about-title {
+    color: #287f7c;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.about-content h2 {
+    color: #123638;
+    font-family: Georgia, serif;
+    margin-bottom: 22px;
+}
+
+.about-description {
+    color: #65777a;
+    font-size: 17px;
+    line-height: 1.8;
+    max-width: 750px;
+}
+
+/* Feature Cards */
+.feature-card {
+    background-color: white;
+    border: 1px solid #e5dfd3;
+    border-radius: 8px;
+    min-height: 235px;
+}
+
+/* Feature Icons */
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: #c8f0e9;
+    color: #006b68;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 25px;
+    font-weight: 500;
+
+    margin-bottom: 24px;
+}
+
+.feature-icon svg {
+    width: 22px;
+    height: 22px;
+    stroke-width: 2;
+}
+
+/* Card Text */
+.card_heading {
+    color: #173b3b;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 16px;
+}
+
+.card_data {
+    color: #65777a;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Explore Rooms Button Hover */
+/* End Section */
+.end {
+    background-color: #fffdf3;
+}
+
+/* End Content */
+.end-content p {
+    color: #287f7c;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.end-content h2 {
+    color: #123638;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin-bottom: 0;
+}
+
+/* End Button */
+.end-btn {
+    background-color: transparent;
+    color: #173b3b;
+    border: 1px solid #e5dfd3;
+    border-radius: 8px;
+
+    padding: 14px 25px;
+    font-size: 15px;
+
+    transition: all 0.3s ease;
+}
+
+.end-btn:hover {
+    background-color: #fbf4e9;
+    border-color: #e5dfd3;
+    color: #173b3b;
+}
+
+.end-btn i {
+    margin-left: 8px;
+}
