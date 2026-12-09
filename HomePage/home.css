@@ -1,0 +1,721 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+
+.hero-section {
+    width: 100%;
+    min-height: 640px;
+
+    /* Hero Background Image */
+    background-image:
+        linear-gradient(
+            rgba(0, 35, 45, 0.35),
+            rgba(0, 0, 0, 0.30)
+        ),
+        url("../Images/hero-beach.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: flex-start;
+
+    position: relative;
+}
+
+
+
+.hero-content {
+    padding: 120px 40px 60px;
+    color: white;
+    width: 100%;
+}
+
+
+
+.location-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 13px;
+
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 4px;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 25px;
+}
+
+.location-icon {
+    font-size: 17px;
+}
+
+
+
+.hero-subtitle {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+
+    margin-bottom: 20px;
+}
+
+
+
+.hero-title {
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 6vw, 66px);
+    font-weight: normal;
+    line-height: 1.15;
+
+    max-width: 850px;
+    margin-bottom: 28px;
+}
+
+
+
+.hero-description {
+    font-size: 17px;
+    line-height: 1.8;
+
+    max-width: 650px;
+    margin-bottom: 28px;
+}
+
+
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    background-color: #fffdf2;
+    color: #155c5b;
+
+    text-decoration: none;
+
+    padding: 15px 24px;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+    background-color: #e9e4d2;
+    color: #155c5b;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.explore-btn:hover .arrow-icon {
+    transform: translateX(5px);
+}
+.arrow-icon {
+    font-size: 20px;
+    transition: transform 0.3s ease;
+}
+
+
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: 600px;
+        background-position: center;
+    }
+
+    .hero-content {
+        padding: 100px 25px 50px;
+    }
+
+    .hero-title {
+        font-size: 44px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+}
+
+
+@media (max-width: 480px) {
+
+    .hero-section {
+        min-height: 580px;
+    }
+
+    .hero-content {
+        padding: 90px 20px 40px;
+    }
+
+    .location-badge {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+    }
+
+    .hero-title {
+        font-size: 37px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .explore-btn {
+        padding: 13px 18px;
+    }
+
+}
+
+
+/* ================= ROOMS SECTION ================= */
+
+.rooms-section {
+    background-color: #fffdf3;
+    padding: 85px 0 60px;
+}
+
+
+/* Section Header */
+
+.rooms-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.rooms-subtitle {
+    color: #176c68;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.rooms-title {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    color: #102f32;
+    margin: 0;
+}
+
+
+/* See All Button */
+
+.see-all-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 10px 16px;
+
+    color: #173b3b;
+    text-decoration: none;
+
+    border: 1px solid #deddd0;
+    border-radius: 6px;
+
+    font-size: 13px;
+    transition: all 0.3s ease;
+}
+
+.see-all-btn:hover {
+    background-color: #075e59;
+    color: white;
+}
+
+
+/* Room Card */
+
+.room-card {
+    height: 100%;
+    background-color: white;
+
+    border: 1px solid #deddd0;
+    border-radius: 7px;
+    overflow: hidden;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Room Image */
+
+.room-image {
+    height: 263px;
+    position: relative;
+    overflow: hidden;
+}
+
+.room-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.room-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+
+    background-color: #fffdf3;
+    color: #175b59;
+
+    padding: 6px 12px;
+    border-radius: 4px;
+
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* Room Information */
+
+.room-info {
+    padding: 23px 24px 24px;
+}
+
+.room-info h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: normal;
+    color: #173638;
+
+    margin-bottom: 12px;
+}
+
+.room-description {
+    color: #6d7b7a;
+    font-size: 13px;
+    line-height: 1.8;
+
+    min-height: 47px;
+    margin-bottom: 18px;
+}
+
+
+/* Price and Capacity */
+
+.room-details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-top: 1px solid #deddd0;
+    padding-top: 18px;
+    margin-bottom: 20px;
+}
+
+.room-details strong {
+    display: block;
+    color: #173638;
+    font-size: 18px;
+}
+
+.room-details small {
+    display: block;
+    color: #75817f;
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+.room-capacity {
+    color: #71817f;
+    font-size: 13px;
+}
+
+
+/* Room Buttons */
+
+.room-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.room-actions button {
+    flex: 1;
+    padding: 10px 5px;
+
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.quick-view-btn {
+    background-color: #fffdf3;
+    border: 1px solid #deddd0;
+    color: #173638;
+}
+
+.quick-view-btn:hover {
+    background-color: #e9e5d6;
+}
+
+.view-details-btn {
+    background-color: #05615c;
+    border: 1px solid #05615c;
+    color: white;
+}
+
+.view-details-btn:hover {
+    background-color: #034b47;
+    border-color: #034b47;
+}
+
+
+/* Rooms Responsive */
+
+@media (max-width: 768px) {
+
+    .rooms-section {
+        padding: 60px 0 40px;
+    }
+
+    .rooms-header {
+        align-items: flex-start;
+        gap: 20px;
+        flex-direction: column;
+    }
+
+    .rooms-title {
+        font-size: 34px;
+    }
+
+    .room-image {
+        height: 250px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .rooms-title {
+        font-size: 29px;
+    }
+
+    .room-info {
+        padding: 18px;
+    }
+
+    .room-actions button {
+        font-size: 11px;
+    }
+
+}
+
+/* ================= ABOUT / RESORT SECTION ================= */
+
+.about-section {
+    background-color: #fff8ed;
+    padding: 90px 0;
+}
+
+
+/* Resort Image */
+
+.about-image {
+    width: 100%;
+    height: 462px;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.5s ease;
+}
+
+.about-image:hover img {
+    transform: scale(1.03);
+}
+
+
+/* About Content */
+
+.about-content {
+    padding-left: 20px;
+}
+
+.about-subtitle {
+    color: #347c77;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    margin-bottom: 18px;
+}
+
+
+
+.about-title {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    font-weight: normal;
+    line-height: 1.2;
+
+    color: #102f32;
+
+    margin-bottom: 25px;
+}
+
+
+
+.about-description {
+    color: #6c7978;
+    font-size: 15px;
+    line-height: 1.9;
+
+    max-width: 520px;
+    margin-bottom: 28px;
+}
+
+
+
+.about-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 10px 16px;
+
+    background-color: #fffdf3;
+    color: #173b3b;
+
+    border: 1px solid #deddd0;
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-size: 13px;
+
+    transition: all 0.3s ease;
+}
+
+.about-btn span {
+    font-size: 19px;
+    transition: transform 0.3s ease;
+}
+
+.about-btn:hover {
+    background-color: #e9e4d2;
+    color: #075e59;
+}
+
+.about-btn:hover span {
+    transform: translateX(5px);
+}
+
+
+/* About Responsive Design */
+
+@media (max-width: 991px) {
+
+    .about-section {
+        padding: 65px 0;
+    }
+
+    .about-image {
+        height: 400px;
+    }
+
+    .about-content {
+        padding-left: 0;
+    }
+
+    .about-title {
+        font-size: 38px;
+    }
+
+}
+
+
+@media (max-width: 576px) {
+
+    .about-section {
+        padding: 45px 0;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .about-title {
+        font-size: 32px;
+    }
+
+    .about-description {
+        font-size: 14px;
+    }
+
+}
+
+
+
+/* ================= RESORT FEATURES SECTION ================= */
+
+.features-section {
+    background-color: #fffdf2;
+    padding: 90px 0 95px;
+}
+
+
+/* Section Header */
+
+.features-header {
+    margin-bottom: 45px;
+    padding-bottom: 42px;
+    border-bottom: 1px solid #deddd0;
+}
+
+.features-subtitle {
+    color: #347c77;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.features-title {
+    font-family: Georgia, serif;
+    font-size: 43px;
+    font-weight: normal;
+    line-height: 1.2;
+    color: #102f32;
+    margin: 0;
+}
+
+
+/* Features Layout */
+
+.features-list {
+    row-gap: 25px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* Feature Icon */
+
+.feature-icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #c5eee8;
+    color: #07635e;
+
+    border-radius: 50%;
+}
+
+.feature-icon svg {
+    width: 21px;
+    height: 21px;
+}
+
+
+/* Feature Content */
+
+.feature-content h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    font-weight: normal;
+    color: #173638;
+
+    margin: 0 0 7px;
+}
+
+.feature-content p {
+    font-size: 13px;
+    color: #71807d;
+    line-height: 1.5;
+
+    margin: 0;
+}
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 991px) {
+
+    .features-section {
+        padding: 70px 0;
+    }
+
+    .features-title {
+        font-size: 36px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .features-section {
+        padding: 50px 0;
+    }
+
+    .features-header {
+        padding-bottom: 28px;
+        margin-bottom: 30px;
+    }
+
+    .features-title {
+        font-size: 30px;
+    }
+
+    .feature-item {
+        gap: 12px;
+    }
+
+}
+
