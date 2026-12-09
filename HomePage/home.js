@@ -51,3 +51,17 @@ roomButtons.forEach(function (button) {
 
 });
 
+
+// ================= ABOUT SECTION BUTTON =================
+
+const aboutBtn = document.getElementById("aboutBtn");
+
+aboutBtn.addEventListener("click", function (event) {
+
+    event.preventDefault();
+
+    alert("Discover more about our resort!");
+
+});
+
+
