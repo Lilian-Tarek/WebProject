@@ -1,0 +1,92 @@
+:root {
+  --primary-color: #546b6c;
+  --secondary-color: #005c5c;
+  --lightsecondary-color:#c5efe7;
+  --background-color: #fdfbf8;
+--font-display: "Cormorant Garamond", Georgia, serif;
+}
+/* navbar */
+
+.navbar .logo
+{
+  font-family:var(--font-display);
+}
+.navbar .logo-word
+{
+  color:var(--primary-color);
+  font-size:15px;
+}
+.navbar .navbar-brand span
+{
+  color:var(--secondary-color);
+  background-color:var(--lightsecondary-color);
+}
+/* end navbar */
+/* start explore */
+.explore
+{
+  background-color:var(--background-color);
+}
+.explore .heading span
+{
+color:var(--secondary-color);
+}
+.explore .heading h2
+{
+font-family:var(--font-display);
+font-size:50px;
+}
+.explore .heading p
+{
+  color:var(--primary-color);
+
+}
+.explore form input,.explore form select
+{
+background-color:var(--background-color);
+} 
+.explore .card-body a
+{
+  background-color:var(--secondary-color);
+
+}
+.explore .card-body p
+{
+  color:var(--primary-color);
+
+}
+.explore .card-body span
+{
+  color:var(--primary-color);
+  font-size:15px;
+
+}
+.explore .card h2
+{
+ font-family:var(--font-display);
+ 
+}
+/* end explore */
+/* start footer */
+footer
+{
+   background-color:#004f5d;
+ color:var(--background-color);
+}
+footer a
+{
+ color:var(--background-color);
+
+}
+footer  h2
+{
+   font-family:var(--font-display);
+
+}
+footer .logo p
+{
+  background-color:#19606d;
+
+}
+
+/* end footer */
