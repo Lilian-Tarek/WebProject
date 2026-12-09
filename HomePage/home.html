@@ -2,81 +2,257 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>North Cove - Home</title>
+        <title>North Cove - Home</title>
 
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="../bootstrap.min.css">
+        <!-- Bootstrap CSS -->
+        <link rel="stylesheet" href="../bootstrap.min.css">
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="home.css">
-</head>
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="home.css">
+    </head>
 
-<body>
+    <body>
 
-    <!--  NAVBAR  -->
-    
+        <!--  NAVBAR  -->
 
-    <!-- HOME PAGE CONTENT  -->
+        <!-- HOME PAGE CONTENT  -->
 
-    <main>
+        <main>
 
-       
-        <section class="hero-section">
+            <section class="hero-section">
 
-            <div class="hero-content">
+                <div class="hero-content">
 
-                
-                <div class="location-badge">
-                    <span class="location-icon">&#9906;</span>
-                    NORTH COVE - MAUI, HAWAII
+                    <div class="location-badge">
+                        <span class="location-icon">&#9906;</span>
+                        NORTH COVE - MAUI, HAWAII
+                    </div>
+
+                    <p class="hero-subtitle">
+                        WELCOME TO SLOWER DAYS
+                    </p>
+
+                    <h1 class="hero-title">
+                        Escape to Your Perfect
+                        <br>
+                        Beach Getaway
+                    </h1>
+
+                    <p class="hero-description">
+                        Find a little more room to breathe, with warm ocean air
+                        just beyond
+                        <br class="desktop-break">
+                        your door.
+                    </p>
+
+                    <a href="#rooms" class="explore-btn" id="exploreBtn">
+                        Explore Our Rooms
+                        <span class="arrow-icon">&rarr;</span>
+                    </a>
+
                 </div>
 
-                
-                <p class="hero-subtitle">
-                    WELCOME TO SLOWER DAYS
-                </p>
+            </section>
 
-                
-                <h1 class="hero-title">
-                    Escape to Your Perfect
-                    <br>
-                    Beach Getaway
-                </h1>
+            <!-- ================= ROOMS SECTION ================= -->
 
-                
-                <p class="hero-description">
-                    Find a little more room to breathe, with warm ocean air just beyond
-                    <br class="desktop-break">
-                    your door.
-                </p>
+            <section class="rooms-section" id="rooms">
 
-                
-                <a href="#rooms" class="explore-btn" id="exploreBtn">
-                    Explore Our Rooms
-                    <span class="arrow-icon">&rarr;</span>
-                </a>
+                <div class="container">
 
-            </div>
+                    <!-- Section Header -->
+                    <div class="rooms-header">
 
-        </section>
+                        <div>
+                            <p class="rooms-subtitle">STAY A LITTLE LONGER</p>
+                            <h2 class="rooms-title">Find your place by the
+                                sea</h2>
+                        </div>
 
-        <!-- ================= OTHER HOME SECTIONS ================= -->
-        <!-- Other sections will be added here later -->
+                        <a href="#rooms" class="see-all-btn">
+                            See all rooms
+                            <span>&rarr;</span>
+                        </a>
 
-    </main>
+                    </div>
 
-    <!--  FOOTER   -->
+                    <!-- Rooms Cards -->
+                    <div class="row g-4">
 
+                        <!-- Standard Room -->
+                        <div class="col-lg-4 col-md-6">
 
-    <!-- Bootstrap JavaScript -->
-    <script src="../bootstrap.bundle.min.js"></script>
+                            <div class="room-card">
 
-    <!-- Custom JavaScript -->
-    <script src="home.js"></script>
+                                <div class="room-image">
+                                    <img src="../Images/room-standard.jpg"
+                                        alt="Standard Room">
 
-</body>
+                                    <span class="room-badge">Standard</span>
+                                </div>
+
+                                <div class="room-info">
+
+                                    <h3>Shoreline King</h3>
+
+                                    <p class="room-description">
+                                        A calm, light-filled room with
+                                        everything you
+                                        need for easy days by the water.
+                                    </p>
+
+                                    <div class="room-details">
+                                        <div>
+                                            <strong>$219</strong>
+                                            <small>per night</small>
+                                        </div>
+
+                                        <span class="room-capacity">
+                                            ♙ Up to 2
+                                        </span>
+                                    </div>
+
+                                    <div class="room-actions">
+                                        <button class="quick-view-btn"
+                                            data-room="Shoreline King">
+                                            ◎ Quick view
+                                        </button>
+
+                                        <button class="view-details-btn"
+                                            data-room="Shoreline King">
+                                            View details ↗
+                                        </button>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Deluxe Room -->
+                        <div class="col-lg-4 col-md-6">
+
+                            <div class="room-card">
+
+                                <div class="room-image">
+                                    <img src="../Images/room-deluxe.jpg"
+                                        alt="Deluxe Room">
+
+                                    <span class="room-badge">Deluxe</span>
+                                </div>
+
+                                <div class="room-info">
+
+                                    <h3>Palm Garden Deluxe</h3>
+
+                                    <p class="room-description">
+                                        Room to settle in, with twin queen beds
+                                        and a
+                                        breezy view over the palms.
+                                    </p>
+
+                                    <div class="room-details">
+                                        <div>
+                                            <strong>$289</strong>
+                                            <small>per night</small>
+                                        </div>
+
+                                        <span class="room-capacity">
+                                            ♙ Up to 4
+                                        </span>
+                                    </div>
+
+                                    <div class="room-actions">
+                                        <button class="quick-view-btn"
+                                            data-room="Palm Garden Deluxe">
+                                            ◎ Quick view
+                                        </button>
+
+                                        <button class="view-details-btn"
+                                            data-room="Palm Garden Deluxe">
+                                            View details ↗
+                                        </button>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Suite Room -->
+                        <div class="col-lg-4 col-md-6">
+
+                            <div class="room-card">
+
+                                <div class="room-image">
+                                    <img src="../Images/room-ocean-suite.jpg"
+                                        alt="Oceanfront Suite">
+
+                                    <span class="room-badge">Suite</span>
+                                </div>
+
+                                <div class="room-info">
+
+                                    <h3>Tidepool Oceanfront Suite</h3>
+
+                                    <p class="room-description">
+                                        Wake to a wide ocean view, then linger
+                                        on your
+                                        private balcony a little longer.
+                                    </p>
+
+                                    <div class="room-details">
+                                        <div>
+                                            <strong>$425</strong>
+                                            <small>per night</small>
+                                        </div>
+
+                                        <span class="room-capacity">
+                                            ♙ Up to 3
+                                        </span>
+                                    </div>
+
+                                    <div class="room-actions">
+                                        <button class="quick-view-btn"
+                                            data-room="Tidepool Oceanfront Suite">
+                                            ◎ Quick view
+                                        </button>
+
+                                        <button class="view-details-btn"
+                                            data-room="Tidepool Oceanfront Suite">
+                                            View details ↗
+                                        </button>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ================= END ROOMS SECTION ================= -->
+
+        </main>
+
+        <!--  FOOTER   -->
+
+        <!-- Bootstrap JavaScript -->
+        <script src="../bootstrap.bundle.min.js"></script>
+
+        <!-- Custom JavaScript -->
+        <script src="home.js"></script>
+
+    </body>
 </html>
