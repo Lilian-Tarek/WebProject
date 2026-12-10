@@ -141,6 +141,7 @@
     border: 1px solid #e5dfd3;
     border-radius: 8px;
     min-height: 235px;
+    transition: all 0.3s ease;
 }
 
 /* Feature Icons */
@@ -167,6 +168,11 @@
     stroke-width: 2;
 }
 
+.card-hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: all 0.3s ease;
+}
 /* Card Text */
 .card_heading {
     color: #173b3b;
@@ -210,14 +216,13 @@
     color: #173b3b;
     border: 1px solid #e5dfd3;
     border-radius: 8px;
-
     padding: 14px 25px;
     font-size: 15px;
-
     transition: all 0.3s ease;
 }
 
-.end-btn:hover {
+/* increase stength of selector */
+.end-btn.end-btn-hover {
     background-color: #fbf4e9;
     border-color: #e5dfd3;
     color: #173b3b;
