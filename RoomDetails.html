@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Room Details</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./bootstrap.min.css" />
+    <link rel="stylesheet" href="./RoomDetails.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- start navbar -->
+    <nav class="navbar navbar-expand-lg border-bottom">
+      <div class="container p-1">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#"
+          ><span class="rounded-circle p-2"
+            ><i class="fa-solid fa-water fs-3"></i
+          ></span>
+          <div class="d-flex flex-column gap-0">
+            <p class="fs-3 fw-medium p-0 m-0 lh-1 logo">Coastline</p>
+            <p class="logo-word p-0 m-0 lh-1.5">Beach Resort</p>
+          </div></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarTogglerDemo02"
+          aria-controls="navbarTogglerDemo02"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+          <ul class="navbar-nav ms-auto gap-4 mb-2 mb-lg-0 fw-semibold">
+            <li class="nav-item text-md-start text-center">
+              <a class="nav-link" aria-current="page" href="./HomePage/home.html">Home</a>
+            </li>
+            <li class="nav-item text-md-start text-center">
+              <a class="nav-link active" href="#">Rooms</a>
+            </li>
+            <li class="nav-item text-md-start text-center">
+              <a class="nav-link" href="#">About</a>
+            </li>
+            <li class="nav-item text-md-start text-center">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+            <li class="nav-item my-1 w-fit text-md-start text-center">
+              <a
+                class="nav-link border border-dark-subtle px-3 rounded-1 p-1 w-fit btn-class"
+                href="#"
+                >Get in Touch</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--end navbar-  -->
+
+    <!-- start content -->
+    <main class="main-sec">
+      <!-- start navigation -->
+      <div class="container py-3">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-0">
+            <li class="breadcrumb-item">
+              <a class="breadcrumb-link nav-link" href="./HomePage/home.html">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="#005c5c"
+                  class="bi bi-house-door"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4.5a.5.5 0 0 0 .5-.5v-4h2v4a.5.5 0 0 0 .5.5H14a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM2.5 14V7.707l5.5-5.5 5.5 5.5V14H10v-4a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v4z"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li class="breadcrumb-divider mx-2 nav-item">/</li>
+            <li class="breadcrumb-item">
+              <a class="breadcrumb-link nav-link" href="WebProject/Search.html"
+                >Rooms</a
+              >
+            </li>
+            <li class="breadcrumb-divider mx-2 nav-item">/</li>
+            <li class="breadcrumb-item" aria-current="page">
+              <a
+                class="breadcrumb-link nav-link active"
+                id="breadcrumb-link"
+                href="#"
+                >Single Economy</a
+              >
+            </li>
+          </ol>
+        </nav>
+      </div>
+      <!-- end navigation -->
+      <!-- upper section start -->
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-12 col-lg-7">
+            <!-- Main Hero Image Container -->
+            <div class="hero-media position-relative mb-2">
+              <img
+                id="mainImage"
+                src="Images/room-5.jpeg"
+                class="w-100 shadow-sm hero-img"
+                alt="Hotel Bedroom Main View"
+              />
+              <button
+                type="button"
+                class="favorite-btn"
+                aria-label="Save to favorites"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#2f4447"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"
+                  />
+                </svg>
+              </button>
+            </div>
+
+            <!-- 4-Column Thumbnail Row -->
+            <div class="row g-2">
+              <div class="col-3">
+                <img
+                  src="Images/room-5.jpeg"
+                  id="first-thumbnail"
+                  class="w-100 rounded-3 thumb-img border border-2"
+                  style="border-color: #005c5c !important"
+                  alt="Bedroom Thumbnail"
+                  onclick="changeFirstImage(this)"
+                />
+              </div>
+              <div class="col-3">
+                <img
+                  src="Images/room-2.jpeg"
+                  id="scnd-thumbnail"
+                  class="w-100 rounded-3 thumb-img"
+                  alt="Bathroom Thumbnail"
+                  onclick="changeOtherImage(this, 1)"
+                />
+              </div>
+              <div class="col-3">
+                <img
+                  src="Images/room-3.jpeg"
+                  id="third-thumbnail"
+                  class="w-100 rounded-3 thumb-img"
+                  alt="Balcony Ocean View Thumbnail"
+                  onclick="changeOtherImage(this, 2)"
+                />
+              </div>
+              <div class="col-3">
+                <img
+                  src="Images/room-4.jpeg"
+                  id="frth-thumbnail"
+                  class="w-100 rounded-3 thumb-img"
+                  alt="Living Area Thumbnail"
+                  onclick="changeOtherImage(this, 3)"
+                />
+              </div>
+            </div>
+          </div>
+          <!-- room details -->
+          <div class="col-12 col-lg-5 d-flex flex-column">
+            <div>
+              <span class="chip py-1">
+                <span class="chip-icon">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 30 30"
+                    fill="#FAD28A"
+                    stroke="#F5B041"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"
+                    />
+                  </svg>
+                </span>
+                Featured
+              </span>
+              <h2 id="header" class="my-3">Single Economy</h2>
+              <p>
+                A spacious and elegant room with a stunning ocean view, designed
+                for your ultimate comfort.
+              </p>
+              <hr />
+              <div class="room-specs">
+                <div class="spec">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <!-- Foreground Person -->
+                    <circle cx="9.5" cy="8.5" r="3.5" />
+                    <path d="M3.5 19c0-3.3 2.7-6 6-6s6 2.7 6 6" />
+
+                    <!-- Background Person -->
+                    <path
+                      d="M14.5 5.2a3.5 3.5 0 0 1 0 6.6c2.6.6 4.5 2.9 4.5 5.7"
+                    />
+                  </svg>
+
+                  <p>Up to <span id="capacity">2</span> Guests</p>
+                </div>
+
+                <div class="spec">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 11V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4" />
+                    <path d="M5 11v-1a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1" />
+                    <path d="M12 11v-1a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1" />
+                    <path d="M3 13a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5H3v-5z" />
+                    <path d="M3 18v3" />
+                    <path d="M21 18v3" />
+                  </svg>
+
+                  <p>1 King Bed</p>
+                </div>
+
+                <div class="spec">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="5 9 5 5 9 5" />
+                    <polyline points="19 15 19 19 15 19" />
+                    <polyline points="15 5 19 5 19 9" />
+                    <line x1="19" y1="5" x2="14" y2="10" />
+                    <polyline points="9 19 5 19 5 15" />
+                    <line x1="5" y1="19" x2="10" y2="14" />
+                  </svg>
+
+                  <p>35 m <sup>2</sup></p>
+                </div>
+
+                <div class="spec">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V9z" />
+                    <path d="M17 10h2a2.5 2.5 0 0 1 0 5h-2" />
+                    <line x1="5" y1="21" x2="17" y2="21" />
+                    <line x1="8" y1="4" x2="8" y2="6" />
+                    <line x1="11" y1="4" x2="11" y2="6" />
+                    <line x1="14" y1="4" x2="14" y2="6" />
+                  </svg>
+
+                  <p>Breakfast Included</p>
+                </div>
+              </div>
+              <hr />
+            </div>
+            <div
+              class="room-booking mt-4 mt-lg-4 d-flex justify-content-between align-items-lg-start flex-wrap gap-1"
+            >
+              <h2 id="price" >
+                $100
+                <sub style="font-size: 16px; font-weight: 400">per night</sub>
+              </h2>
+              <div class="room-booking-box d-flex align-items-center gap-2">
+                <div class="counter">
+                  <button
+                    type="button"
+                    onclick="countDown()"
+                    aria-label="Decrease nights"
+                  >
+                    −
+                  </button>
+                  <button type="button" class="counter-value" id="cnt-btn">
+                    1
+                  </button>
+                  <button
+                    type="button"
+                    onclick="countUp()"
+                    aria-label="Increase nights"
+                  >
+                    +
+                  </button>
+                </div>
+                <button
+                  type="button"
+                  class="btn btn-book"
+                  onclick="changeModal()"
+                  data-bs-toggle="modal"
+                  data-bs-target="#bookingModal"
+                >
+                  Book Now
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    class="bi bi-arrow-right-short"
+                    viewBox="0 0 16 16"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"
+                    />
+                  </svg>
+                </button>
+                <!-- Start PopUp -->
+
+                <!-- Booking Modal -->
+                <div class="modal fade" id="bookingModal" tabindex="-1">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content booking-modal">
+                      <div class="modal-header">
+                        <div>
+                          <span class="booking-subtitle"
+                            >YOUR STAY, YOUR WAY</span
+                          >
+                          <h4 class="modal-title">Complete Your Booking</h4>
+                        </div>
+                        <button
+                          type="button"
+                          class="btn-close"
+                          data-bs-dismiss="modal"
+                        ></button>
+                      </div>
+
+                      <div class="modal-body">
+                        <!-- Room Summary -->
+                        <div class="room-summary">
+                          <img
+                            id="bookingImage"
+                            src="Images/room-5.jpeg"
+                            alt="Room"
+                          />
+                          <div>
+                            <h6 id="bookingRoomName">Double Economy</h6>
+                            <p class="mb-1">Breakfast Included</p>
+                            <span id="bookingPrice">$200</span
+                            ><span> / night</span>
+                          </div>
+                        </div>
+
+                        <form id="bookingForm">
+                          <!-- Price Details -->
+                          <div class="price-summary mt-4">
+                            <div class="d-flex justify-content-between">
+                              <span>Price per night</span>
+                              <span id="nightPrice">$200</span>
+                            </div>
+
+                            <div class="d-flex justify-content-between mt-2">
+                              <span>Number of nights</span>
+                              <span id="nightCount">1</span>
+                            </div>
+
+                            <hr />
+
+                            <div
+                              class="d-flex justify-content-between align-items-center"
+                            >
+                              <strong>Total Price</strong>
+                              <h4 id="totalPrice">$200</h4>
+                            </div>
+                          </div>
+
+                          <button type="submit" class="confirm-btn">
+                            Confirm Booking <span>→</span>
+                          </button>
+
+                          <p class="secure-text text-center mt-3 mb-0">
+                            <i class="bi bi-shield-check"></i>
+                            Your booking details are secure.
+                          </p>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- end upper section -->
+      <!-- lower section start -->
+      <div class="container mt-5 pb-5">
+        <div class="room-info-grid">
+          <div class="room-about">
+            <h3>About This Room</h3>
+            <p>
+              Enjoy a perfect blend of luxury and relaxation in our Deluxe
+              Room. With modern amenities, a comfortable king bed, and a
+              private balcony overlooking the ocean, this room is ideal for
+              couples or solo travelers seeking a memorable stay.
+            </p>
+          </div>
+          <div class="room-amenities">
+            <h3>Amenities</h3>
+            <div class="amenities-list">
+                <div class="amenity">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                    <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                    <line x1="12" y1="20" x2="12.01" y2="20" />
+                  </svg>
+                  <span> Free Wi-Fi </span>
+                </div>
+                <div class="amenity">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="3" y="5" width="18" height="12" rx="2" />
+                    <line x1="8" y1="21" x2="16" y2="21" />
+                    <line x1="12" y1="17" x2="12" y2="21" />
+                    <line x1="7" y1="10" x2="7" y2="12" />
+                    <line x1="17" y1="10" x2="17" y2="12" />
+                  </svg>
+                  <span> Smart TV </span>
+                </div>
+                <div class="amenity">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <line x1="12" y1="2" x2="12" y2="22" />
+                    <line x1="3.34" y1="7" x2="20.66" y2="17" />
+                    <line x1="3.34" y1="17" x2="20.66" y2="7" />
+                    <polyline points="9 5 12 8 15 5" />
+                    <polyline points="9 19 12 16 15 19" />
+                    <polyline points="5 11 8 9.5 6.5 6.5" />
+                    <polyline points="19 13 16 14.5 17.5 17.5" />
+                    <polyline points="6.5 17.5 8 14.5 5 13" />
+                    <polyline points="17.5 6.5 16 9.5 19 11" />
+                  </svg>
+                  <span> Air Conditioning </span>
+                </div>
+                <div class="amenity">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4v-3z" />
+                    <path d="M8 12V7a2.5 2.5 0 0 1 5 0v1" />
+                    <line x1="7" y1="19" x2="6" y2="21" />
+                    <line x1="17" y1="19" x2="18" y2="21" />
+                  </svg>
+                  <span> Private Bathroom </span>
+                </div>
+                <div class="amenity">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 10h11v5a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5v-5z" />
+                    <path d="M16 11h2a2.5 2.5 0 0 1 0 5h-2" />
+                    <line x1="5" y1="20" x2="16" y2="20" />
+                    <line x1="8" y1="6" x2="8" y2="6.01" />
+                    <line x1="10.5" y1="6" x2="10.5" y2="6.01" />
+                    <line x1="13" y1="6" x2="13" y2="6.01" />
+                  </svg>
+                  <span> Coffee Maker </span>
+                </div>
+                <div class="amenity">
+                  <svg
+                    xmlns="http://w3.org"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#005c5c"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"
+                    />
+                    <path
+                      d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"
+                    />
+                  </svg>
+                  <span>Ocean View</span>
+                </div>
+              </div>
+            </div>
+          <div class="weekend">
+              <h4>Need Help?</h4>
+              <p>Our team is here<br />to assist you.</p>
+              <button class="btn-contact" type="button">
+                Contact Us
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-arrow-right-short"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+    </main>
+    <!-- end content -->
+    <!-- start footer -->
+    <footer class="py-5">
+      <div class="container">
+        <div class="row">
+          <div
+            class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-lg-start align-items-center"
+          >
+            <div class="logo d-flex gap-2 align-items-center">
+              <p class="p-2 rounded-circle">
+                <i class="fa-solid fa-water text-white"></i>
+              </p>
+              <h2 class="text-white fs-1 pb-2">Coastline</h2>
+            </div>
+
+            <p class="text-center text-md-start">
+              A little more sea air, a little less hurry. Find your own easy
+              rhythm on the coast.
+            </p>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-lg-start align-items-center"
+          >
+            <h2 class="text-white fs-4">EXPLORE</h2>
+            <ul class="list-unstyled mt-2">
+              <li><a href="#" class="text-decoration-none">Our rooms</a></li>
+              <li class="my-3">
+                <a href="#" class="text-decoration-none">Our story</a>
+              </li>
+              <li><a href="#" class="text-decoration-none">Get in touch</a></li>
+            </ul>
+          </div>
+
+          <div
+            class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-lg-start align-items-center"
+          >
+            <h2 class="text-white fs-4">FIND US</h2>
+            <ul class="list-unstyled mt-2">
+              <li class="d-flex gap-2">
+                <i class="fa-solid fa-location-dot mt-2"></i>
+                <span class="text-center text-md-start"
+                  >27 Shoreline Road<br />North Cove, Maui, HI 96708</span
+                >
+              </li>
+              <li class="text-center text-md-start">
+                <a href="tel:+18085550148" class="text-decoration-none"
+                  >+1 (808) 555-0148</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <hr class="text-light" />
+        <div
+          class="container d-flex justify-content-md-between justify-content-center flex-wrap"
+        >
+          <p class="m-0 text-md:start text-center">
+            © 2026 Coastline Beach Resort
+          </p>
+          <p class="m-0 text-md:start text-center">
+            A fictional resort website concept
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- end footer -->
+    <script src="./bootstrap.bundle.min.js"></script>
+    <script src="./RoomDetails.js"></script>
+  </body>
+</html>
