@@ -9,7 +9,29 @@
 body {
     font-family: Arial, sans-serif;
 }
+:root {
+  --primary-color: #546b6c;
+  --secondary-color: #005c5c;
+  --lightsecondary-color:#c5efe7;
+  --background-color: #fdfbf8;
+--font-display: "Cormorant Garamond", Georgia, serif;
+}
+/* navbar */
 
+.navbar .logo
+{
+  font-family:var(--font-display);
+}
+.navbar .logo-word
+{
+  color:var(--primary-color);
+  font-size:15px;
+}
+.navbar .navbar-brand span
+{
+  color:var(--secondary-color);
+  background-color:var(--lightsecondary-color);
+}
 
 
 .hero-section {
@@ -719,3 +741,26 @@ body {
 
 }
 
+/* start footer */
+footer
+{
+   background-color:#004f5d;
+ color:var(--background-color);
+}
+footer a
+{
+ color:var(--background-color);
+
+}
+footer  h2
+{
+   font-family:var(--font-display);
+
+}
+footer .logo p
+{
+  background-color:#19606d;
+
+}
+
+/* end footer */

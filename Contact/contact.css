@@ -1,11 +1,34 @@
 body {
     margin: 0;
 }
+:root {
+  --primary-color: #546b6c;
+  --secondary-color: #005c5c;
+  --lightsecondary-color:#c5efe7;
+  --background-color: #fdfbf8;
+--font-display: "Cormorant Garamond", Georgia, serif;
+}
+/* navbar */
 
+.navbar .logo
+{
+  font-family:var(--font-display);
+}
+.navbar .logo-word
+{
+  color:var(--primary-color);
+  font-size:15px;
+}
+.navbar .navbar-brand span
+{
+  color:var(--secondary-color);
+  background-color:var(--lightsecondary-color);
+}
+/* end navbar */
 /* hero */
 .contact-hero {
     background-color: #fffcf3;
-    padding: 95px 50px;
+    padding: 95px 0px;
 }
 
 .contact-subtitle {
@@ -35,7 +58,7 @@ body {
 
 /* Form */
 .contact-section {
-    padding: 45px 50px;
+    padding: 45px 0px;
     font-family: Arial, sans-serif;
 }
 
@@ -133,7 +156,7 @@ body {
 
 /* Location */
 .location-section {
-    padding: 30px 40px;
+    padding: 30px 20px;
 }
 
 .location-section .contact-subtitle {
@@ -253,9 +276,9 @@ body {
 .footer-content {
     display: flex;
     justify-content: space-between;
-    gap: 40px;
-    padding: 60px 40px;
-    margin: 0px 30px;
+    /* gap: 40px; */
+    padding: 60px 0px;
+    /* margin: 0px 30px; */
 }
 
 .footer-logo {

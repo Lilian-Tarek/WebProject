@@ -5,7 +5,7 @@ const rooms = [
     type: "Single",
     price: 100,
     capacity: 1,
-    image: "./Images/room-1.jpeg",
+    image: "../Images/room-1.jpeg",
   },
   {
     id: 2,
@@ -13,7 +13,7 @@ const rooms = [
     type: "Single",
     price: 150,
     capacity: 1,
-    image: "./Images/room-2.jpeg",
+    image: "../Images/room-2.jpeg",
   },
   {
     id: 3,
@@ -21,7 +21,7 @@ const rooms = [
     type: "Single",
     price: 250,
     capacity: 1,
-    image: "./Images/room-3.jpeg",
+    image: "../Images/room-3.jpeg",
   },
   {
     id: 4,
@@ -29,7 +29,7 @@ const rooms = [
     type: "Single",
     price: 300,
     capacity: 1,
-    image: "./Images/room-4.jpeg",
+    image: "../Images/room-4.jpeg",
   },
   {
     id: 5,
@@ -37,7 +37,7 @@ const rooms = [
     type: "Double",
     price: 200,
     capacity: 2,
-    image: "./Images/room-5.jpeg",
+    image: "../Images/room-5.jpeg",
   },
   {
     id: 6,
@@ -45,7 +45,7 @@ const rooms = [
     type: "Double",
     price: 250,
     capacity: 2,
-    image: "./Images/room-6.jpeg",
+    image: "../Images/room-6.jpeg",
   },
   {
     id: 7,
@@ -53,7 +53,7 @@ const rooms = [
     type: "Double",
     price: 300,
     capacity: 2,
-    image: "./Images/room-7.jpeg",
+    image: "../Images/room-7.jpeg",
   },
   {
     id: 8,
@@ -61,7 +61,7 @@ const rooms = [
     type: "Double",
     price: 400,
     capacity: 2,
-    image: "./Images/room-8.jpeg",
+    image: "../Images/room-8.jpeg",
   },
   {
     id: 9,
@@ -69,7 +69,7 @@ const rooms = [
     type: "Family",
     price: 300,
     capacity: 3,
-    image: "./Images/room-9.jpeg",
+    image: "../Images/room-9.jpeg",
   },
   {
     id: 10,
@@ -77,7 +77,7 @@ const rooms = [
     type: "Family",
     price: 350,
     capacity: 4,
-    image: "./Images/room-10.jpeg",
+    image: "../Images/room-10.jpeg",
   },
   {
     id: 11,
@@ -85,7 +85,7 @@ const rooms = [
     type: "Family",
     price: 400,
     capacity: 5,
-    image: "./Images/room-11.jpeg",
+    image: "../Images/room-11.jpeg",
   },
   {
     id: 12,
@@ -93,7 +93,7 @@ const rooms = [
     type: "Family",
     price: 500,
     capacity: 6,
-    image: "./Images/room-12.jpeg",
+    image: "../Images/room-12.jpeg",
   },
 ];
 
@@ -145,7 +145,7 @@ function displayRooms() {
 </div>
 <p><i class="fa-solid fa-users fs-4 ms-2"></i>
             Up to ${found[i].capacity} </p></div>
-            <a href="./RoomDetails.html?id=${i}" class="btn btn-dark my-3">View Details <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="../RoomDetails/RoomDetails.html?id=${i}" class="btn btn-dark my-3">View Details <i class="fa-solid fa-arrow-right"></i></a>
           </div>
         </div>
       </div>

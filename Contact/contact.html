@@ -5,22 +5,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="../bootstrap.min.css"/>
     <link rel="stylesheet" href="./contact.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+
 </head>
 
 <body>
     <!-- nav bar -->
+<nav class=" navbar navbar-expand-lg ">
+  <div class="container p-1">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#"><span class="rounded-circle p-2"><i class="fa-solid fa-water fs-3"></i></span>
+    <div class="d-flex flex-column gap-0">
+        <p class="fs-3 fw-medium p-0 m-0 lh-1 logo">Coastline</p>
+        <p class="logo-word p-0 m-0  lh-1.5">Beach Resort</p>
+    </div></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+      <ul class="navbar-nav ms-auto gap-4 mb-2 mb-lg-0 fw-semibold ">
+        <li class="nav-item text-md-start text-center">
+          <a class="nav-link active" aria-current="page" href="../HomePage/home.html">Home</a>
+        </li>
+            <li class="nav-item text-md-start text-center">
+          <a class="nav-link" href="../Search/Search.html">Rooms</a>
+        </li>       <li class="nav-item text-md-start text-center">
+          <a class="nav-link" href="../About/about.html">About</a>
+        </li>       <li class="nav-item my-1 w-fit text-md-start text-center">
+          <a class="nav-link border border-dark-subtle px-3  rounded-1 p-1 w-fit" href="../Contact/contact.html">Get in Touch</a>
+        </li>
+      </ul>
 
+    </div>
+  </div>
+</nav>
     <!-- hero -->
     <div class='contact-hero'>
-        <p class="contact-subtitle">We’re happy to help</p>
+  <div class="container">
+          <p class="contact-subtitle">We’re happy to help</p>
         <p class="contact-title">Get in Touch</p>
         <p class="contact-description">Questions about the resort or your stay? Send us a note—we’d love to hear from
             you.</p>
+  </div>
     </div>
     <!-- Form-->
-    <section class="contact-section">
+    <section class="contact-section container">
 
         <p class="contact-subtitle">Send a Note</p>
 
@@ -65,7 +97,7 @@
         </form>
     </section>
     <!-- Location -->
-    <section class="location-section">
+    <section class="location-section container">
 
         <p class="contact-subtitle">Find your way</p>
 
@@ -146,12 +178,13 @@
 
     </section>
     <!-- Footer -->
-    <footer class="site-footer">
+    <footer class="site-footer ">
 
-        <div class="footer-content">
+       <div class="container">
+         <div class="footer-content row">
 
             <!-- Brand -->
-            <div class="footer-brand">
+            <div class="footer-brand col-12 col-md-6 col-lg-4">
 
                 <div class="footer-logo">
 
@@ -175,7 +208,7 @@
             </div>
 
             <!-- Explore -->
-            <div class="footer-links">
+            <div class="footer-links col-12 col-md-6 col-lg-4">
 
                 <h3 class="footer-heading">Explore</h3>
 
@@ -188,7 +221,7 @@
             </div>
 
             <!-- Contact Information -->
-            <div class="footer-contact">
+            <div class="footer-contact col-12 col-md-6 col-lg-4">
 
                 <h3 class="footer-heading">Find us</h3>
 
@@ -210,9 +243,10 @@
             </div>
 
         </div>
+       </div>
 
         <!-- Copyright -->
-        <div class="footer-bottom">
+        <div class="footer-bottom container">
 
             <p>© 2026 Coastline Beach Resort</p>
 
@@ -221,6 +255,8 @@
         </div>
 
     </footer>
+    <script src="../bootstrap.bundle.min.js"></script>
+
     <script src="./contact.js"></script>
 </body>
 
