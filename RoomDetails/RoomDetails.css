@@ -1,0 +1,456 @@
+:root {
+  --primary-color: #546b6c;
+  --secondary-color: #005c5c;
+  --lightsecondary-color:#c5efe7;
+  --background-color: #fdfbf8;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+}
+/* navbar */
+
+.navbar .logo
+{
+  font-family:var(--font-display);
+}
+.navbar .logo-word
+{
+  color:var(--primary-color);
+  font-size:15px;
+}
+.navbar .navbar-brand span
+{
+  color:var(--secondary-color);
+  background-color:var(--lightsecondary-color);
+}
+.navbar .btn-class:hover
+{
+    background-color:var(--background-color);
+}
+/* end navbar */
+
+main .nav-link, .nav-item{
+    color:var(--secondary-color);
+}
+    .thumb-img {
+      height: clamp(62px, 8vw, 110px);
+      object-fit: cover;
+      cursor: pointer;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+    .thumb-img:hover {
+      opacity: 0.85;
+    }
+    .favorite-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 42px;
+      height: 42px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: none;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(11, 63, 68, 0.16);
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .favorite-btn:hover {
+      transform: scale(1.05);
+    }
+
+.main-sec{
+        background-color: #fdfbf8;
+        color: var(--secondary-color);
+}
+.chip{
+  background-color: #FDF0D9;
+  border-radius: 15px;
+  padding-inline: 12px;
+}
+.btn-book{
+  background-color: var(--secondary-color);
+  border-color: var(--secondary-color);
+  color: white;
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.btn-book:hover{
+  background-color: #FDF0D9;
+  border-color: var(--secondary-color);
+  color: var(--secondary-color);
+}
+.counter{
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border: 1px solid #ece3d3;
+  border-radius: 9px;
+  padding: 2px;
+}
+.counter button{
+  padding: 6px 11px;
+  margin-inline: 1px;
+  background-color: transparent;
+  border: none;
+  font-size: 15px;
+  line-height: 1;
+  color: #6b7b7b;
+}
+.counter .counter-value{
+  color: #2f4447;
+  font-weight: 600;
+  cursor: default;
+}
+.weekend{
+  background-image: url('./palm.png');
+  background-size: contain;
+  background-position: right center;
+  background-repeat: no-repeat;
+  height: 195px;
+  padding: 25px;
+  border-radius: 10px;
+}
+.btn-contact{
+  background-color: #fff;
+  border: 1px solid #cfe0da;
+  padding: 10px 16px;
+  border-radius: 9px;
+  color: #0b4f52;
+  font-weight: 500;
+}
+
+.btn-contact:hover{
+  background-color: #005c5c;
+  color: white;
+}
+.hero-img {
+  height: clamp(220px, 34vw, 360px);
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: center;
+}
+/* start footer */
+footer
+{
+   background-color:#004f5d;
+ color:var(--background-color);
+}
+footer a
+{
+ color:var(--background-color);
+
+}
+footer  h2
+{
+   font-family:var(--font-display);
+
+}
+footer .logo p
+{
+  background-color:#19606d;
+
+}
+
+/* end footer */
+
+/* start modal */
+.booking-modal {
+  border: none;
+  border-radius: 20px;
+  background: #fffdf9;
+  padding: 10px;
+}
+
+.booking-modal .modal-header {
+  border: none;
+  padding: 20px 22px 10px;
+}
+
+.booking-subtitle {
+  color: #b58b50;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.booking-modal .modal-title {
+  color: #005c5c;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.booking-modal .modal-body {
+  padding: 15px 22px 22px;
+}
+
+.room-summary {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #f1f7f5;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.room-summary img {
+  width: 90px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.room-summary h6 {
+  color: #005c5c;
+  font-weight: 700;
+}
+
+.room-summary p {
+  color: #777;
+  font-size: 13px;
+}
+
+.room-summary span {
+  color: #b58b50;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.booking-modal .form-label {
+  color: #005c5c;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.booking-modal .form-control,
+.booking-modal .form-select {
+  border: 1px solid #dce7e3;
+  border-radius: 9px;
+  padding: 11px;
+  color: #444;
+}
+
+.booking-modal .form-control:focus,
+.booking-modal .form-select:focus {
+  border-color: #005c5c;
+  box-shadow: 0 0 0 3px rgba(0,92,92,.1);
+}
+
+.price-summary {
+  background: #fbf1df;
+  padding: 17px;
+  border-radius: 12px;
+  color: #555;
+  font-size: 14px;
+}
+
+.price-summary hr {
+  border-color: #ddcfb6;
+}
+
+.price-summary strong,
+.price-summary h4 {
+  color: #005c5c;
+  font-weight: 700;
+}
+
+.confirm-btn {
+  width: 100%;
+  background: #005c5c;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 9px;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: .3s;
+}
+
+.confirm-btn:hover {
+  background: #004545;
+}
+
+.confirm-btn span {
+  margin-left: 8px;
+}
+
+.secure-text {
+  color: #888;
+  font-size: 12px;
+}
+
+/* ================= Design polish (reference layout) ================= */
+
+/* brand */
+.logo-word {
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.navbar .nav-link {
+  color: #2f4447;
+  font-size: 15px;
+}
+.navbar .nav-link:hover {
+  color: var(--secondary-color);
+}
+.navbar .nav-link.active {
+  color: #0b3f44;
+  font-weight: 700;
+}
+.navbar .btn-class {
+  border-radius: 8px !important;
+  padding: 8px 18px !important;
+  font-size: 15px;
+}
+@media (min-width: 992px) {
+  .navbar-nav {
+    gap: 2rem !important;
+  }
+}
+
+/* typography */
+main p {
+  color: #5f7173;
+}
+
+#header {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 3.9vw, 4rem);
+  font-weight: 600;
+  line-height: 1.08;
+}
+
+#price {
+  font-size: clamp(2rem, 2.8vw, 2.75rem);
+  font-weight: 600;
+}
+#price sub {
+  color: #7c8c8d;
+}
+
+main h3 {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.2vw, 2.05rem);
+  font-weight: 600;
+}
+
+.weekend h4 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 600;
+}
+
+/* room details */
+.room-specs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+.room-specs .spec {
+  padding-left: 1.5rem;
+}
+.room-specs .spec:first-child {
+  padding-left: 0;
+}
+.room-specs .spec + .spec {
+  border-left: 1px solid #e5ded1;
+}
+.room-specs .spec p {
+  margin: 0.35rem 0 0;
+  font-size: 15px;
+}
+
+.room-booking-box {
+  background-color: #fdf7ec;
+  border: 1px solid #f1e7d6;
+  border-radius: 12px;
+  padding: 0.5rem;
+}
+
+/* lower info section */
+.room-info-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.15fr;
+  column-gap: 2.5rem;
+}
+.room-amenities {
+  border-left: 1px solid #e8e2d6;
+  padding-left: 2.5rem;
+}
+.amenities-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4rem 1rem;
+}
+.amenity {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* ================= Responsive ================= */
+
+/* keep the footer's bottom texts separated when they share a line */
+footer .container.d-flex {
+  gap: 0.25rem 1.5rem;
+}
+
+/* 992-1199: tightest 3-column range — keep the palm clear of the copy */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .weekend {
+    background-size: auto 60%;
+    background-position: right 8px top 20px;
+  }
+
+  .weekend p {
+    max-width: 62%;
+  }
+}
+
+/* tablets & below: stack the lower info section */
+@media (max-width: 991.98px) {
+  .room-info-grid {
+    grid-template-columns: 1fr;
+    row-gap: 1.75rem;
+  }
+
+  .room-amenities {
+    border-left: 0;
+    padding-left: 0;
+  }
+}
+
+/* phones: price + booking row stacks under the price */
+@media (max-width: 767.98px) {
+  .room-booking {
+    flex-direction: column;
+    align-items: stretch !important;
+    margin-top: 1.5rem !important;
+  }
+
+  .room-booking .room-booking-box {
+    justify-content: space-between;
+  }
+}
+
+/* small phones: room highlights become a 2x2 grid without dividers */
+@media (max-width: 575.98px) {
+  .room-specs {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 0.75rem;
+  }
+
+  .room-specs .spec {
+    padding-left: 0;
+  }
+
+  .room-specs .spec + .spec {
+    border-left: 0;
+  }
+}

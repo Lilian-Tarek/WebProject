@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="./bootstrap.min.css"/>
+    <link rel="stylesheet" href="./Search.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+</head>
+<body>
+  <!-- start navbar -->
+<nav class=" navbar navbar-expand-lg ">
+  <div class="container p-1">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#"><span class="rounded-circle p-2"><i class="fa-solid fa-water fs-3"></i></span>
+    <div class="d-flex flex-column gap-0">
+        <p class="fs-3 fw-medium p-0 m-0 lh-1 logo">Coastline</p>
+        <p class="logo-word p-0 m-0  lh-1.5">Beach Resort</p>
+    </div></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+      <ul class="navbar-nav ms-auto gap-4 mb-2 mb-lg-0 fw-semibold ">
+        <li class="nav-item text-md-start text-center">
+          <a class="nav-link active" aria-current="page" href="./HomePage/home.html">Home</a>
+        </li>
+            <li class="nav-item text-md-start text-center">
+          <a class="nav-link" href="#">Rooms</a>
+        </li>       <li class="nav-item text-md-start text-center">
+          <a class="nav-link" href="#">About</a>
+        </li>       <li class="nav-item my-1 w-fit text-md-start text-center">
+          <a class="nav-link border border-dark-subtle px-3  rounded-1 p-1 w-fit" href="#">Get in Touch</a>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+</nav>
+    <!--end navbar-  -->
+<!-- start explore -->
+<div class="explore py-5">
+  <div class="container">
+    <!-- start explore heading -->
+<div class="heading">
+  <span class="fs-5">A room for your kind of getaway</span>
+  <h2 class="fw-bold my-2 ">Explore Our Rooms</h2>
+  <p>From a restful king room to a suite with the ocean just beyond your balcony, find a stay that feels like yours</p>
+</div>
+<!-- end explore heading -->
+<!-- start filters -->'
+ </div>'
+ <hr/>
+<div class="filters py-5 ">
+<div class="container">
+<form class="bg-white rounded-2 p-3 my-4 row border border-1 border-light-subtle">
+<div class="d-flex flex-column gap-2 col-12 col-md-6 col-lg-3">
+<label for="title" class="fw-medium">Search rooms</label>
+<input id="title" class="form-control rounded-2 p-2 " name="title" placeholder="Search for your room" type="text"/>
+</div>
+<div class="d-flex flex-column gap-2 col-12 col-md-6 col-lg-3">
+<label for="tyle" class="fw-medium">Room Type</label>
+<select id="type" class="form-control rounded-2 p-2 " name="type" placeholder="All types" >
+  <option value="All">All Types</option>
+  <option value="Single">Single</option>
+<option value="Double">Double</option>
+<option value="Family">Family</option>
+</select>
+</div>
+<div class="d-flex flex-column gap-2 col-12 col-md-6 col-lg-3">
+<label for="guests" class="fw-medium">Guests</label>
+<input id="guests" class="form-control rounded-2 p-2 " name="guests" placeholder="Capacity" min="1" type="number"/>
+</div>
+<div class="d-flex flex-column gap-2 col-12 col-md-6 col-lg-3">
+<label for="price" class="fw-medium">Price</label>
+<select id="price" class="form-control rounded-2 p-2 " name="price" placeholder="Start From Price" type="text">
+   <option value="All">Any Price</option>
+  <option value="All">Any Price</option>
+  <option value="100">Up to $100</option>
+  <option value="200">Up to $200</option>
+  <option value="300">Up to $300</option>
+  <option value="500">Up to $500</option>
+</select>
+</div>
+</form>
+<div class="cards row my-5" id="roomsContainer">
+</div>
+</div>
+</div>
+<!-- end filters -->
+
+</div>
+<!-- end explore -->
+<!-- start footer -->
+<footer class="py-5">
+  <div class="container ">
+    <div class="row ">
+    <div class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-lg-start align-items-center">
+      <div class="logo d-flex gap-2 align-items-center">
+      <p class=" p-2 rounded-circle">  <i class="fa-solid fa-water text-white"></i></p>
+        <h2 class="text-white fs-1 pb-2">Coastline</h2>
+      </div>
+
+      <p class="text-center text-md-start">
+        A little more sea air, a little less hurry. Find your own easy rhythm on the coast.
+      </p>
+
+    </div>
+
+    <div  class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-lg-start align-items-center" >
+      <h2 class="text-white fs-4">EXPLORE</h2>
+      <ul class="list-unstyled mt-2">
+        <li><a href="#" class="text-decoration-none">Our rooms</a></li>
+        <li class="my-3"><a href="./HomePage/home.html" class="text-decoration-none ">Our story</a></li>
+        <li><a href="#" class="text-decoration-none">Get in touch</a></li>
+      </ul>
+    </div>
+
+    <div  class="col-12 col-md-6 col-lg-4 d-flex flex-column align-items-lg-start align-items-center">
+      <h2 class="text-white fs-4 ">FIND US</h2>
+      <ul class="list-unstyled mt-2">
+        <li class="d-flex gap-2 ">
+          <i class="fa-solid fa-location-dot mt-2"></i>
+          <span class="text-center text-md-start ">27 Shoreline Road<br />North Cove, Maui, HI 96708</span>
+        </li>
+        <li class="text-center text-md-start ">
+          <a href="tel:+18085550148" class="text-decoration-none">+1 (808) 555-0148</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+<hr class="text-light"/>
+  <div class="container d-flex justify-content-md-between justify-content-center flex-wrap ">
+    <p class="m-0 text-md:start text-center ">© 2026 Coastline Beach Resort</p>
+    <p class="m-0 text-md:start text-center">A fictional resort website concept</p>
+  </div>
+  </div>
+</footer>
+<!-- end footer -->
+<script src="./bootstrap.bundle.min.js"></script>
+<script src="./Search.js"></script>
+</body>
+</html>
