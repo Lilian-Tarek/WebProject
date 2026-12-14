@@ -105,7 +105,7 @@ main .nav-link, .nav-item{
   cursor: default;
 }
 .weekend{
-  background-image: url('./palm.png');
+  background-image: url('../Images/palm.png');
   background-size: contain;
   background-position: right center;
   background-repeat: no-repeat;
@@ -120,6 +120,7 @@ main .nav-link, .nav-item{
   border-radius: 9px;
   color: #0b4f52;
   font-weight: 500;
+  text-decoration: none;
 }
 
 .btn-contact:hover{
